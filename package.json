@@ -1,0 +1,39 @@
+{
+  "name": "vectorlock-devvit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VectorLock Daily — Deterministic Coupled Tumbler-Dial & Pin-Vector Cryptographic Lock Puzzle for Reddit Devvit.",
+  "scripts": {
+    "dev": "vite",
+    "build:client": "vite build",
+    "build:server": "esbuild src/server/index.ts --bundle --platform=node --format=cjs --outfile=dist-server/index.cjs",
+    "build": "vite build && npm.cmd run build:server",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "devvit:playtest": "devvit playtest"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.15.6",
+    "@devvit/web": "^0.15.6",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "devvit": "^0.15.6",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11",
+    "vitest": "^2.1.8"
+  }
+}
